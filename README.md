@@ -37,7 +37,7 @@ navigation. Touch consistency and alignment still need refinement. See the
 - **Touch (experimental, opt-in XNU HID):** FocalTech FT5446 on I2C-3 at
   `0x38`, reset GPIO 64, IRQ GPIO 65; 10 slots, 1080x2280 coordinate range.
   Other daisy variants can use Goodix GT9xx at `0x5d` or FocalTech FT5435.
-- **RAM:** tested 4 GB variant; XNU uses the upper-memory subset starting at
+- **RAM:** tested 3 GB variant; XNU uses the upper-memory subset starting at
   `0xa0000000`, size `0x57f00000` (with a separate 1 MiB panic-log reservation)
 
 ## What Changed From Vince
