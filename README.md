@@ -7,7 +7,7 @@ disabled by default; `daisytouch_hid=1` enables the filtered GPIO HID path with
 the prerequisites in the [touchscreen plan](docs/TOUCHSCREEN-PLAN.md#0194-opt-in-filtered-hid-for-springboard).
 
 **Status (2026-10-29):** iOS 16.7.16 **homescreen and basic touch navigation
-confirmed** on the 3 GB / 64 GB daisy. The user can navigate SpringBoard with
+confirmed** on the 4 GB / 64 GB daisy. The user can navigate SpringBoard with
 the 0194 filtered-HID image configured for eight CPUs and no persistent logger.
 Responsiveness remains inconsistent and GPU acceleration is not enabled.
 See [boot diagnostics](docs/BOOT-DEBUG.md) for image provenance and commands.
@@ -37,7 +37,7 @@ navigation. Touch consistency and alignment still need refinement. See the
 - **Touch (experimental, opt-in XNU HID):** FocalTech FT5446 on I2C-3 at
   `0x38`, reset GPIO 64, IRQ GPIO 65; 10 slots, 1080x2280 coordinate range.
   Other daisy variants can use Goodix GT9xx at `0x5d` or FocalTech FT5435.
-- **RAM:** tested 3 GB variant; XNU uses the upper-memory subset starting at
+- **RAM:** tested 4 GB variant; XNU uses the upper-memory subset starting at
   `0xa0000000`, size `0x57f00000` (with a separate 1 MiB panic-log reservation)
 
 ## What Changed From Vince
