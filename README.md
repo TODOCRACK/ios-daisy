@@ -14,8 +14,8 @@ El kernel y el shim se cargan siempre con `fastboot boot` (solo RAM). Lo único 
 de iOS en la partición `userdata`.
 
 **Advertencia:** la raíz de iOS ocupa `userdata`, así que Android no está en el móvil.
-La copia de Android está en el PC (ver docs/RESTORE_ANDROID.md). No flashear imágenes
-de terceros sin verificar su hash.
+La copia de Android deberás guardarla en tu PC (ver docs/RESTORE_ANDROID.md). 
+No flashear imágenes de terceros sin verificar su hash.
 
 _Última actualización: 2026-11-30_
 
