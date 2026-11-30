@@ -4,7 +4,7 @@
 
 Xiaomi Redmi 6 Pro 64/4 (Daisy / Qualcomm MSM8953 Snapdragon 625), targeting iOS 16
 
-The actual REPO where i'm working on updates is on private (for now) :P
+The actual REPO where i'm working on updates :P
 
 Pruebas de bring-up de iOS 16.7.16 en el **Xiaomi Mi A2 Lite (daisy, MSM8953)** de **4 GB**, mediante un kernel XNU
 (línea vince, CI de proxer05) con un shim de arranque propio. :))
