@@ -108,6 +108,7 @@ se obtienen de los proyectos de origen (ver Créditos).
 
 ## Créditos
 
+- mi queridísimo compañero Claude
 - arabaci0711-ux/ios-vince: base del shim y de los parches XNU para vince.
 - proxer05/ios-vince: rama daisy, sonda táctil, configuración de alimentación y registro persistente.
 - dipa-studio/ios-sweet: scripts de construcción de la raíz de iOS.
