@@ -28,7 +28,7 @@ _Última actualización: 2026-11-30_
 | Raíz de iOS 16.7.16 (20H392) de 50 GB en `userdata` (HFS+, construida con las herramientas de ios-sweet) | OK: arranca hasta la pantalla de inicio |
 | Táctil: alimentación L10/L6 por RPM e identidad del controlador (id 0x5422) | OK |
 | Táctil: desbloqueo, Ajustes, cambio de idioma y región | OK, lento e irregular |
-| 1 núcleo (`cpus=1`) | Es lento de cojones, puedes irte a echar un café volver y aun sigue cargando |
+| 1 núcleo (`cpus=1`) | Es lento de cojones, puedes irte a echar un café volver y aun sigue cargando, este modo es para poder hacer un log de arranque de todo el SO con daisylog=1 al construir la imagen, si no quieres log, usa el de abajo. |
 | 8 núcleos (`cpus=8`) | Arranca, es estable pero tarda como 5 mins en arrancar; sin medir con exactitud |
 | Registro de consola persistente (`daisylog=1`, solo con 1 núcleo) | OK |
 | Brillo fijo de la pantalla (WLED del PMI8950, ~6 %) | OK (parche 0217) |
