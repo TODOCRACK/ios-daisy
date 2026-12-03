@@ -28,8 +28,8 @@ _Última actualización: 2026-11-30_
 | Raíz de iOS 16.7.16 (20H392) de 50 GB en `userdata` (HFS+, construida con las herramientas de ios-sweet) | OK: arranca hasta la pantalla de inicio |
 | Táctil: alimentación L10/L6 por RPM e identidad del controlador (id 0x5422) | OK |
 | Táctil: desbloqueo, Ajustes, cambio de idioma y región | OK, lento e irregular |
-| 1 núcleo (`cpus=1`) | Estable |
-| 8 núcleos (`cpus=8`) | Arranca, pero tarda más de 10 minutos; sin medir con calma |
+| 1 núcleo (`cpus=1`) | Es lento de cojones, puedes irte a echar un café volver y aun sigue cargando |
+| 8 núcleos (`cpus=8`) | Arranca, es estable pero tarda como 5 mins en arrancar; sin medir con exactitud |
 | Registro de consola persistente (`daisylog=1`, solo con 1 núcleo) | OK |
 | Brillo fijo de la pantalla (WLED del PMI8950, ~6 %) | OK (parche 0217) |
 | Apagar la retroiluminación con la pantalla apagada y volver a encenderla | En pruebas (parche 0219) |
