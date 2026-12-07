@@ -10,7 +10,7 @@ diff --git a/bsd/dev/vince_input.c b/bsd/dev/vince_input.c
  static uint32_t qup_last_bus_error, qup_last_error;
  
  static uint32_t
-@@ -1587,6 +1589,36 @@
+@@ -1587,6 +1589,37 @@
  }
  
  /*
@@ -18,6 +18,7 @@ diff --git a/bsd/dev/vince_input.c b/bsd/dev/vince_input.c
 + * on = set the level, then enable the module (0xd846 bit 7); off = disable the module. The level is
 + * daisywledlvl (default 0x0100, about 6 %). Called from the framebuffer power request (SweetFramebuffer.cpp).
 + */
++extern int vince_pmic_read(unsigned ppid, unsigned reg, uint8_t *val);
 +void vince_wled_panel(int on);
 +
 +void
@@ -47,7 +48,7 @@ diff --git a/bsd/dev/vince_input.c b/bsd/dev/vince_input.c
   * daisywled=1: read-only dump of the PMI8950 WLED (SID 3: control page 0xd8, sink page 0xd9) through the
   * observer channels, with the arbiter owner of each page. Nothing is written. It runs from its own thread
   * 8 s after start and repeats twice, 25 s apart, so the console can be photographed.
-@@ -1642,28 +1674,7 @@
+@@ -1642,28 +1675,7 @@
  	(void)result;
  	in_sleep(&touch_chan, 8000);
  	if (daisy_wled_wopt) {
@@ -77,7 +78,7 @@ diff --git a/bsd/dev/vince_input.c b/bsd/dev/vince_input.c
  	}
  	for (unsigned pass = 0; pass < 3; pass++) {
  		if (pass) {
-@@ -1695,6 +1706,10 @@
+@@ -1695,6 +1707,10 @@
  	(void)PE_parse_boot_argn("daisytouch_gpio", &daisy_gpio, sizeof(daisy_gpio));
  	(void)PE_parse_boot_argn("daisywled", &daisy_wled, sizeof(daisy_wled));
  	(void)PE_parse_boot_argn("daisywledw", &daisy_wled_wopt, sizeof(daisy_wled_wopt));
