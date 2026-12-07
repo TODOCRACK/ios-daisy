@@ -32,7 +32,7 @@ _Última actualización: 2026-11-30_
 | 8 núcleos (`cpus=8`) | Arranca, es estable pero tarda como 5 mins en arrancar; sin medir con exactitud |
 | Registro de consola persistente (`daisylog=1`, solo con 1 núcleo) | OK |
 | Brillo fijo de la pantalla (WLED del PMI8950, ~6 %) | OK (parche 0217) |
-| Apagar la retroiluminación con la pantalla apagada y volver a encenderla | En pruebas (parche 0219) |
+| Apagar la retroiluminación con la pantalla apagada y volver a encenderla | Funciona (parche 0219) |
 | Control de brillo de iOS | No funciona todavía |
 | Standby de la CPU / apagado del móvil | No implementado |
 | Aceleración GPU (Adreno 506) | No implementada |
